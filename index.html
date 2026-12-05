@@ -128,6 +128,27 @@
         #participants .ntu-mark { padding: 4px; }
 
 
+        #awards .table-responsive { width: 90%; margin: 0 auto 28px; }
+        .award-table { width: 100%; margin-bottom: 0; table-layout: fixed; }
+        .award-table caption {
+            padding: 12px 0;
+            color: var(--aiff-highlight);
+            text-align: center;
+            font: 700 18px Montserrat, sans-serif;
+            text-transform: uppercase;
+        }
+        #awards .award-table th, #awards .award-table td {
+            vertical-align: middle;
+            text-align: center;
+            white-space: normal;
+        }
+        .award-table thead th:nth-child(3) { width: 37%; }
+        .award-table tbody th { color: var(--aiff-accent); }
+        @media (max-width: 767px) {
+            #awards .table-responsive { width: 100%; }
+            .award-table { min-width: 580px; }
+        }
+
         .program-date {
             margin-bottom: 28px;
             color: var(--aiff-highlight);
@@ -565,6 +586,63 @@
                             </div>
                         </div>
                     </div>
+            </section>
+
+            <section id="awards" class="text-left">
+                <div class="container">
+                    <div class="col-lg-10 col-lg-offset-1">
+                        <h2 class="text-center">Award Winners &amp; Nominees</h2>
+                        <div class="table-responsive">
+                            <table class="table table-bordered award-table">
+                                <caption>Best Film Award</caption>
+                                <thead><tr><th scope="col">Film</th><th scope="col">Artists / Directors</th><th scope="col">Organisation</th><th scope="col">Country / Region</th></tr></thead>
+                                <tbody>
+                                    <tr><th scope="rowgroup" rowspan="4">The Great Man</th><td>Junjie Zhang</td><td>The Hong Kong University of Science and Technology (Guangzhou)</td><td rowspan="4">China Hong Kong</td></tr>
+                                    <tr><td>Weijia Feng</td><td>City University of Hong Kong</td></tr>
+                                    <tr><td>David Kei Man Yip</td><td>The Hong Kong University of Science and Technology (Guangzhou)</td></tr>
+                                    <tr><td>James She</td><td>The Hong Kong University of Science and Technology (Guangzhou)</td></tr>
+                                </tbody>
+                                <tbody>
+                                    <tr><th scope="row">A Day in the Life of Ming</th><td>Yinqian Li</td><td>Shan Studio</td><td>Mainland China</td></tr>
+                                </tbody>
+                                <tbody>
+                                    <tr><th scope="row">I Lived</th><td>Bharat Parmar</td><td>The Indie Photographs</td><td>India</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="table table-bordered award-table">
+                                <caption>Best Technical Innovation Award</caption>
+                                <thead><tr><th scope="col">Film</th><th scope="col">Artists / Directors</th><th scope="col">Organisation</th><th scope="col">Country / Region</th></tr></thead>
+                                <tbody>
+                                    <tr><th scope="row">BUT</th><td>Shiqin Hou</td><td>The Hong Kong University of Science and Technology</td><td>China Hong Kong</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="table table-bordered award-table">
+                                <caption>Best Auteur Expression Award</caption>
+                                <thead><tr><th scope="col">Film</th><th scope="col">Artists / Directors</th><th scope="col">Organisation</th><th scope="col">Country / Region</th></tr></thead>
+                                <tbody>
+                                    <tr><th scope="row">TOK TOK</th><td>Shinho Lee</td><td>308 ART CREW</td><td>Korea</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="table table-bordered award-table">
+                                <caption>Award Nominations</caption>
+                                <thead><tr><th scope="col">Film</th><th scope="col">Artists / Directors</th><th scope="col">Organisation</th><th scope="col">Country / Region</th></tr></thead>
+                                <tbody>
+                                    <tr><th scope="rowgroup" rowspan="2">Echoes, Whispers and Memories</th><td>Mark Chavez</td><td>Media Art Nexus</td><td rowspan="2">Singapore</td></tr>
+                                    <tr><td>Ina Conradi</td><td>Nanyang Technological University</td></tr>
+                                </tbody>
+                                <tbody>
+                                    <tr><th scope="row">A Place in Between</th><td>Ya'ir Gabriel Magall</td><td>Magallfilms</td><td>Germany</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
             </section>
 
             <section id="guests" class="text-center">
